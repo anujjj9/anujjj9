@@ -18,5 +18,5 @@ I'm passionate about building AI/ML projects and continuously learning new techn
 * Contribute to open source
 * Land an AI/ML internship
 
-📫 **Let's connect:**
+📫 **Let's connect-**
 LinkedIn: www.linkedin.com/in/anuj-kumar-gupta-99x23b
